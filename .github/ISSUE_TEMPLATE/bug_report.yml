@@ -1,0 +1,41 @@
+name: Bug 反馈
+description: 反馈 蜕 · Molt 的扫描异常、界面问题或崩溃情况
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！建议先在应用内 **「巡检历史 → 操作记录（Bug 反馈日志）」** 点击 **「导出反馈日志」** 生成当天脱敏后的 `molt-feedback-YYYYMMDD.json` 并附在下方（已自动剥离用户名与非系统盘符）。
+  - type: input
+    id: version
+    attributes:
+      label: Molt 版本
+      placeholder: 例如 v2.0.2
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows 版本
+      placeholder: 例如 Windows 11 23H2 / Windows 10 22H2
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请描述你执行了什么操作、预期结果与实际结果。
+      placeholder: |
+        1. 点击「开始体检」
+        2. 选中 ...
+        3. 实际出现 ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 补充确认
+      options:
+        - label: 我已附上（或确认是否需要附上）脱敏后的 `molt-feedback-YYYYMMDD.json`
+        - label: 我已确认截图中不包含个人敏感路径或隐私信息

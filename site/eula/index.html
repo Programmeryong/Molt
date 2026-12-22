@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>用户协议与隐私说明 — 蜕 · Molt</title>
+    <meta name="description" content="蜕（Molt）最终用户许可协议（EULA）、隐私保护承诺与高危操作风险告知。" />
+    <link rel="canonical" href="https://molt.example.com/eula/" />
+    <link rel="icon" type="image/png" href="../assets/logo.png" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand-link" href="/">
+          <img class="brand-logo" src="../assets/logo.png" alt="蜕 Molt 图标" width="28" height="28" />
+          <span class="brand-name">蜕 · Molt</span>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="/">首页</a>
+          <a href="/changelog/" class="hide-sm">更新日志</a>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Programmeryong/Molt/releases/latest">
+            下载 v2.0.2
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="article-wrap">
+      <h1>最终用户许可协议（EULA）与隐私说明</h1>
+      <div class="article-meta">版权归属：泳猿 · 联系邮箱：yongyuan261210@gmail.com · 生效日期：2026-12-22</div>
+      <div class="article-card">
+        <pre class="eula-pre">在安装或使用「蜕 · 软件残留治理（Molt）」（以下简称“本软件”）前，请仔细阅读本协议。点击“我接受”、安装或使用本软件，即表示您已阅读、理解并同意接受本协议的全部条款。
+
+一、授权范围与使用限制
+1. 本软件为闭源免费软件，授权您在个人或内部日常办公电脑上免费安装与使用。
+2. 未经版权归属方（泳猿）书面许可，您不得对本软件进行以下行为：
+   （1）反编译、反汇编、逆向工程、破解或试图获取源代码；
+   （2）修改、二次打包、捆绑推广软件、冒名发布或去除版权/品牌标识；
+   （3）出售、出租、收费分发或用于其他直接商业转售活动。
+3. 本软件的一切知识产权、商标、界面设计与规则配置均归泳猿所有。
+
+二、软件功能与安全边界
+1. 本软件专注于 Windows 桌面端软件更新残壳、孤儿卸载残骸与用户自定路径的治理与空间变化审计。
+2. 本软件默认采用“只读扫描优先”模式：扫描本身不会修改或删除任何文件。
+3. 常规清理操作仅将通过校验的条目移入 Windows 回收站，并提供操作日志与 SHA-256 还原校验机制。
+
+三、高危操作与风险告知
+尽管本软件内置了多层安全护栏（白名单一票否决、进程/服务/计划任务/快捷方式引用检测、48 小时冷却期、独占句柄锁复检与清理上限熔断），您仍应知悉并自行确认以下高危操作的风险：
+1. 手动解锁「疑似残留」或「自定规则（高危只读）」条目：该类操作由您主动确认解锁，请务必核对目标路径、体积与文件内容。
+2. 手动添加自定管理路径：因路径由您自行指定，请勿将业务数据、聊天记录、证书密钥或重要文档目录加入清理规则。
+3. 授权开启「回收站到期永久清理」：该功能默认关闭；一旦您主动授权开启，满足条件的条目将在到期后被从回收站中永久删除且不可恢复。请根据自身需要审慎选择是否开启及保留期。
+4. 每周只读巡检计划任务：开启后仅在后台执行只读扫描、快照归档与报告生成（以及在您单独授权时执行到期回收站清理）。
+
+四、隐私与本地数据说明
+1. 全程本地运行：本软件不内置广告、不追踪用户行为，也不会在后台静默向任何服务器上传您的文件或扫描结果。
+2. 本地存储内容：配置、空间快照、清理历史 CSV、规则观察账本及每日操作记录均仅保存在您本机的用户数据目录（%APPDATA%\MoltCleaner\）中。
+3. 日志与反馈脱敏：每日操作记录严格限制单文件不超过 1 MB，并自动保留最近 14 天；导出的脱敏规则样本与 Bug 反馈 JSON 文件会自动剥离用户名、非系统盘符及敏感字段，仅在您主动点击导出并发送时才会离开您的设备。
+
+五、免责声明（按现状提供）
+1. 本软件按“现状（AS IS）”提供，不作任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及无错误运行担保。
+2. 因计算机环境千差万别，在适用法律允许的最大范围内，对于因以下情形导致的任何直接或间接数据丢失、软件异常或损失，版权归属方不承担赔偿责任：
+   （1）用户未核对路径而主动确认清理、手动解锁高危项或添加错误自定路径；
+   （2）用户主动授权开启回收站到期永久清理后导致的文件不可恢复；
+   （3）用户自行在 Windows 中清空回收站导致的无法还原；
+   （4）第三方软件、安全软件、操作系统更新或硬件故障导致的异常。
+
+六、协议更新与联系方式
+1. 本软件后续版本可能会更新本协议内容，新版协议将随安装包及应用内「用户协议」入口同步提供。
+2. 如对本协议、功能使用、漏洞反馈或隐私保护有任何疑问，请联系：
+   版权归属：泳猿
+   联系邮箱：yongyuan261210@gmail.com</pre>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 泳猿 · 蜕（Molt）</span>
+        <div class="footer-links">
+          <a href="/">首页</a>
+          <a href="/changelog/">更新日志</a>
+          <a href="mailto:yongyuan261210@gmail.com">联系邮箱</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
