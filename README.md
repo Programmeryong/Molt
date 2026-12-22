@@ -9,6 +9,16 @@
 
 ---
 
+## 界面预览
+
+![扫描清单与五重证据链](./site/assets/shot-scan.png)
+
+| 变化趋势 · 快照 Diff | 巡检历史与审计 |
+| :---: | :---: |
+| ![变化趋势](./site/assets/shot-diff.png) | ![巡检历史](./site/assets/shot-history.png) |
+
+---
+
 ## 下载与校验
 
 - **最新版本**：[`Molt-Setup-2.0.2.exe`](https://github.com/Programmeryong/Molt/releases/latest)（`59.53 MB` · NSIS x64 安装包）
@@ -54,3 +64,4 @@ Get-FileHash .\Molt-Setup-2.0.2.exe -Algorithm SHA256
 - 本仓库为 **蜕 · Molt** 的公开发布与官网仓库（闭源免费分发，不含程序源代码）。
 - 安装与使用前请阅读 [EULA.txt](./EULA.txt)（最终用户许可协议与隐私说明）。
 - 版权归属：**泳猿** · 联系邮箱：`yongyuan261210@gmail.com`
+

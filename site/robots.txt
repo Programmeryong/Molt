@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://molt.example.com/sitemap.xml
+Sitemap: https://molt.lixinyong.com/sitemap.xml
+

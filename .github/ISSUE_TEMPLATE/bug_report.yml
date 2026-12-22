@@ -39,3 +39,4 @@ body:
       options:
         - label: 我已附上（或确认是否需要附上）脱敏后的 `molt-feedback-YYYYMMDD.json`
         - label: 我已确认截图中不包含个人敏感路径或隐私信息
+
