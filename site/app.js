@@ -1,7 +1,23 @@
 'use strict';
 
 (function initMoltSite() {
-  // Handle missing screenshots gracefully until user drops them into /assets/
+  // Microsoft Clarity custom event tracking for download buttons
+  const downloadLinks = document.querySelectorAll('a[data-track-download]');
+  downloadLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      try {
+        if (typeof window.clarity === 'function') {
+          const source = link.getAttribute('data-track-download') || 'unknown';
+          window.clarity('set', 'download_source', source);
+          window.clarity('event', 'download_click');
+        }
+      } catch (_) {
+        // Never block navigation on analytics errors
+      }
+    });
+  });
+
+  // Lightbox for screenshots
   const images = document.querySelectorAll('img[data-lightbox]');
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
@@ -32,4 +48,3 @@
     });
   }
 })();
-
